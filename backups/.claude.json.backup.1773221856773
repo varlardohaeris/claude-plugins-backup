@@ -1,0 +1,28 @@
+{
+  "installMethod": "native",
+  "autoUpdates": false,
+  "customApiKeyResponses": {
+    "approved": [
+      "DgIQiboPcBg-kNxPIQAA"
+    ],
+    "rejected": []
+  },
+  "firstStartTime": "2026-03-05T14:21:57.492Z",
+  "userID": "2f2a283b2115192121fe4e48084aa0c64c77a7e466b401e7efd65df7f8d70a3a",
+  "opusProMigrationComplete": true,
+  "sonnet1m45MigrationComplete": true,
+  "cachedChromeExtensionInstalled": false,
+  "changelogLastFetched": 1773221731819,
+  "autoUpdatesProtectedForNative": true,
+  "oauthAccount": {
+    "accountUuid": "33707284-eaa2-461f-b636-eb77399f36a3",
+    "emailAddress": "webfire232@gmail.com",
+    "organizationUuid": "4dd92c9a-ad2e-4ec7-af85-c69e722bee9d",
+    "hasExtraUsageEnabled": false,
+    "accountCreatedAt": "2024-12-22T12:16:12.154520Z",
+    "displayName": "wujiahua",
+    "organizationRole": "admin",
+    "workspaceRole": null,
+    "organizationName": "wujiahua‘s Individual Org"
+  }
+}

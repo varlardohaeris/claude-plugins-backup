@@ -1,0 +1,11 @@
+{
+  "installMethod": "native",
+  "autoUpdates": false,
+  "firstStartTime": "2026-03-05T14:21:57.492Z",
+  "userID": "2f2a283b2115192121fe4e48084aa0c64c77a7e466b401e7efd65df7f8d70a3a",
+  "opusProMigrationComplete": true,
+  "sonnet1m45MigrationComplete": true,
+  "cachedChromeExtensionInstalled": false,
+  "changelogLastFetched": 1773194235690,
+  "autoUpdatesProtectedForNative": true
+}

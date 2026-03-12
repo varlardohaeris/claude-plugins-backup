@@ -1,0 +1,100 @@
+2026-03-05T14:21:57.396Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-05T14:21:57.397Z [DEBUG] MDM settings load completed in 22ms
+2026-03-05T14:21:57.399Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-05T14:21:57.399Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /Users/gaolei/.claude/settings.json
+2026-03-05T14:21:57.461Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-05T14:21:57.461Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /Users/gaolei/.claude/settings.json
+2026-03-05T14:21:57.462Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-05T14:21:57.463Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /Users/gaolei/.config/nvim/.claude/settings.json
+2026-03-05T14:21:57.463Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-05T14:21:57.463Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /Users/gaolei/.config/nvim/.claude/settings.local.json
+2026-03-05T14:21:57.491Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-05T14:21:57.491Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /Library/Application Support/ClaudeCode/managed-settings.json
+2026-03-05T14:21:57.491Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-05T14:21:57.491Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /Library/Application Support/ClaudeCode/managed-settings.json
+2026-03-05T14:21:57.492Z [ERROR] Failed to save config with lock: Error: ENOENT: no such file or directory, lstat '/Users/gaolei/.claude.json'
+2026-03-05T14:21:57.493Z [DEBUG] Writing to temp file: /Users/gaolei/.claude.json.tmp.70294.1772720517493
+2026-03-05T14:21:57.493Z [DEBUG] Setting permissions for new file: 600
+2026-03-05T14:21:57.494Z [DEBUG] Temp file written successfully, size: 50 bytes
+2026-03-05T14:21:57.494Z [DEBUG] Renaming /Users/gaolei/.claude.json.tmp.70294.1772720517493 to /Users/gaolei/.claude.json
+2026-03-05T14:21:57.495Z [DEBUG] File /Users/gaolei/.claude.json written atomically
+2026-03-05T14:21:57.495Z [DEBUG] [init] configureGlobalMTLS starting
+2026-03-05T14:21:57.495Z [DEBUG] [init] configureGlobalMTLS complete
+2026-03-05T14:21:57.495Z [DEBUG] [init] configureGlobalAgents starting
+2026-03-05T14:21:57.495Z [DEBUG] [init] configureGlobalAgents complete
+2026-03-05T14:21:57.499Z [DEBUG] Writing to temp file: /Users/gaolei/.claude.json.tmp.70294.1772720517499
+2026-03-05T14:21:57.499Z [DEBUG] Preserving file permissions: 100600
+2026-03-05T14:21:57.500Z [DEBUG] Temp file written successfully, size: 130 bytes
+2026-03-05T14:21:57.500Z [DEBUG] Applied original permissions to temp file
+2026-03-05T14:21:57.500Z [DEBUG] Renaming /Users/gaolei/.claude.json.tmp.70294.1772720517499 to /Users/gaolei/.claude.json
+2026-03-05T14:21:57.500Z [DEBUG] File /Users/gaolei/.claude.json written atomically
+2026-03-05T14:21:57.503Z [DEBUG] Error log sink initialized
+2026-03-05T14:21:57.504Z [DEBUG] Writing to temp file: /Users/gaolei/.claude.json.tmp.70294.1772720517504
+2026-03-05T14:21:57.504Z [DEBUG] Preserving file permissions: 100600
+2026-03-05T14:21:57.504Z [DEBUG] Temp file written successfully, size: 166 bytes
+2026-03-05T14:21:57.504Z [DEBUG] Applied original permissions to temp file
+2026-03-05T14:21:57.504Z [DEBUG] Renaming /Users/gaolei/.claude.json.tmp.70294.1772720517504 to /Users/gaolei/.claude.json
+2026-03-05T14:21:57.505Z [DEBUG] File /Users/gaolei/.claude.json written atomically
+2026-03-05T14:21:57.508Z [DEBUG] Writing to temp file: /Users/gaolei/.claude.json.tmp.70294.1772720517508
+2026-03-05T14:21:57.508Z [DEBUG] Preserving file permissions: 100600
+2026-03-05T14:21:57.509Z [DEBUG] Temp file written successfully, size: 205 bytes
+2026-03-05T14:21:57.509Z [DEBUG] Applied original permissions to temp file
+2026-03-05T14:21:57.509Z [DEBUG] Renaming /Users/gaolei/.claude.json.tmp.70294.1772720517508 to /Users/gaolei/.claude.json
+2026-03-05T14:21:57.510Z [DEBUG] File /Users/gaolei/.claude.json written atomically
+2026-03-05T14:21:57.510Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-05T14:21:57.510Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /Users/gaolei/.claude/settings.json
+2026-03-05T14:21:57.515Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-05T14:21:57.515Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /Library/Application Support/ClaudeCode/managed-settings.json
+2026-03-05T14:21:57.516Z [DEBUG] Loading skills from: managed=/Library/Application Support/ClaudeCode/.claude/skills, user=/Users/gaolei/.claude/skills, project=[]
+2026-03-05T14:21:57.517Z [DEBUG] Error log sink initialized
+2026-03-05T14:21:57.520Z [DEBUG] Loaded 0 unique skills (0 unconditional, 0 conditional, managed: 0, user: 0, project: 0, additional: 0, legacy commands: 0)
+2026-03-05T14:21:57.520Z [DEBUG] [Claude in Chrome] Found chrome profiles: Default
+2026-03-05T14:21:57.520Z [DEBUG] installed_plugins.json doesn't exist, returning empty V2 object
+2026-03-05T14:21:57.520Z [DEBUG] Found 0 plugins (0 enabled, 0 disabled)
+2026-03-05T14:21:57.520Z [DEBUG] getPluginSkills: Processing 0 enabled plugins
+2026-03-05T14:21:57.521Z [DEBUG] Registered 0 hooks from 0 plugins
+2026-03-05T14:21:57.521Z [DEBUG] Total plugin skills loaded: 0
+2026-03-05T14:21:57.521Z [DEBUG] Total plugin commands loaded: 0
+2026-03-05T14:21:57.521Z [DEBUG] getSkills returning: 0 skill dir commands, 0 plugin skills, 5 bundled skills, 0 builtin plugin skills
+2026-03-05T14:21:57.526Z [DEBUG] [render] initLayout starting
+2026-03-05T14:21:57.532Z [DEBUG] Git remote URL: https://github.com/LazyVim/starter
+2026-03-05T14:21:57.532Z [DEBUG] Parsed repository: github.com/LazyVim/starter from URL: https://github.com/LazyVim/starter
+2026-03-05T14:21:57.536Z [DEBUG] [render] initLayout complete
+2026-03-05T14:21:57.546Z [DEBUG] Install: Starting installation process (force=false, target=undefined)
+2026-03-05T14:21:57.546Z [DEBUG] Install: Calling installLatest(channelOrVersion=latest, forceReinstall=false)
+2026-03-05T14:21:57.547Z [DEBUG] [render] first ink render: 719ms since process start
+2026-03-05T14:21:57.547Z [DEBUG] [Claude in Chrome] Found brave profiles: Default
+2026-03-05T14:21:57.557Z [DEBUG] [Claude in Chrome] Found edge profiles: Profile 1
+2026-03-05T14:21:57.558Z [DEBUG] [Claude in Chrome] Extension not found in any browser
+2026-03-05T14:21:57.559Z [DEBUG] Writing to temp file: /Users/gaolei/.claude.json.tmp.70294.1772720517559
+2026-03-05T14:21:57.559Z [DEBUG] Preserving file permissions: 100600
+2026-03-05T14:21:57.560Z [DEBUG] Temp file written successfully, size: 248 bytes
+2026-03-05T14:21:57.560Z [DEBUG] Applied original permissions to temp file
+2026-03-05T14:21:57.560Z [DEBUG] Renaming /Users/gaolei/.claude.json.tmp.70294.1772720517559 to /Users/gaolei/.claude.json
+2026-03-05T14:21:57.560Z [DEBUG] File /Users/gaolei/.claude.json written atomically
+2026-03-05T14:21:58.390Z [DEBUG] Writing to temp file: /Users/gaolei/.claude.json.tmp.70294.1772720518390
+2026-03-05T14:21:58.390Z [DEBUG] Preserving file permissions: 100600
+2026-03-05T14:21:58.390Z [DEBUG] Temp file written successfully, size: 289 bytes
+2026-03-05T14:21:58.390Z [DEBUG] Applied original permissions to temp file
+2026-03-05T14:21:58.390Z [DEBUG] Renaming /Users/gaolei/.claude.json.tmp.70294.1772720518390 to /Users/gaolei/.claude.json
+2026-03-05T14:21:58.391Z [DEBUG] File /Users/gaolei/.claude.json written atomically
+2026-03-05T14:21:58.853Z [DEBUG] Checking for native installer update to version 2.1.69
+2026-03-05T14:21:58.859Z [DEBUG] Downloading native installer version 2.1.69
+2026-03-05T14:22:57.160Z [DEBUG] Atomically installed binary to /Users/gaolei/.local/share/claude/versions/2.1.69
+2026-03-05T14:22:57.184Z [DEBUG] Could not remove empty directory at /Users/gaolei/.local/bin/claude: Error: ENOENT: no such file or directory, stat '/Users/gaolei/.local/bin/claude'
+2026-03-05T14:22:57.184Z [DEBUG] Created directory /Users/gaolei/.local/bin for symlink
+2026-03-05T14:22:57.188Z [DEBUG] Atomically updated symlink /Users/gaolei/.local/bin/claude -> /Users/gaolei/.local/share/claude/versions/2.1.69
+2026-03-05T14:22:57.188Z [DEBUG] Successfully updated to version 2.1.69
+2026-03-05T14:22:57.193Z [DEBUG] Writing to temp file: /Users/gaolei/.claude.json.tmp.70294.1772720577193
+2026-03-05T14:22:57.193Z [DEBUG] Preserving file permissions: 100600
+2026-03-05T14:22:57.194Z [DEBUG] Temp file written successfully, size: 383 bytes
+2026-03-05T14:22:57.194Z [DEBUG] Applied original permissions to temp file
+2026-03-05T14:22:57.194Z [DEBUG] Renaming /Users/gaolei/.claude.json.tmp.70294.1772720577193 to /Users/gaolei/.claude.json
+2026-03-05T14:22:57.195Z [DEBUG] File /Users/gaolei/.claude.json written atomically
+2026-03-05T14:22:57.195Z [DEBUG] Native installer: Set installMethod to "native" and disabled legacy auto-updater for protection
+2026-03-05T14:22:57.195Z [DEBUG] Install: installLatest returned version=2.1.69, wasUpdated=true, lockFailed=false
+2026-03-05T14:22:57.204Z [DEBUG] Install: Setup launcher completed with 0 messages
+2026-03-05T14:22:57.204Z [DEBUG] Install: Cleaning up npm installations after successful install
+2026-03-05T14:22:59.460Z [DEBUG] Removed global npm installation of @anthropic-ai/claude-code
+2026-03-05T14:22:59.460Z [DEBUG] Cleaned up 1 npm installation(s)
+2026-03-05T14:22:59.465Z [DEBUG] Install: Shell PATH already configured

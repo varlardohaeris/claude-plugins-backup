@@ -1,0 +1,83 @@
+2026-03-11T01:56:03.815Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-11T01:56:03.816Z [DEBUG] MDM settings load completed in 20ms
+2026-03-11T01:56:03.818Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-11T01:56:03.818Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /Users/gaolei/.claude/settings.json
+2026-03-11T01:56:03.864Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-11T01:56:03.864Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /Users/gaolei/.claude/settings.json
+2026-03-11T01:56:03.864Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-11T01:56:03.864Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /Users/gaolei/Downloads/compiler_club/temp/.claude/settings.json
+2026-03-11T01:56:03.864Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-11T01:56:03.864Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /Users/gaolei/Downloads/compiler_club/temp/.claude/settings.local.json
+2026-03-11T01:56:03.890Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-11T01:56:03.890Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /Library/Application Support/ClaudeCode/managed-settings.json
+2026-03-11T01:56:03.890Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-11T01:56:03.890Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /Library/Application Support/ClaudeCode/managed-settings.json
+2026-03-11T01:56:03.891Z [DEBUG] [init] configureGlobalMTLS starting
+2026-03-11T01:56:03.891Z [DEBUG] [init] configureGlobalMTLS complete
+2026-03-11T01:56:03.891Z [DEBUG] [init] configureGlobalAgents starting
+2026-03-11T01:56:03.891Z [DEBUG] [init] configureGlobalAgents complete
+2026-03-11T01:56:03.893Z [DEBUG] Error log sink initialized
+2026-03-11T01:56:03.893Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-11T01:56:03.893Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /Users/gaolei/.claude/settings.json
+2026-03-11T01:56:03.898Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-11T01:56:03.898Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /Library/Application Support/ClaudeCode/managed-settings.json
+2026-03-11T01:56:03.898Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-11T01:56:03.898Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /Users/gaolei/.claude/settings.json
+2026-03-11T01:56:03.899Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-11T01:56:03.899Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /Users/gaolei/Downloads/compiler_club/temp/.claude/settings.json
+2026-03-11T01:56:03.899Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-11T01:56:03.899Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /Users/gaolei/Downloads/compiler_club/temp/.claude/settings.local.json
+2026-03-11T01:56:03.899Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-11T01:56:03.899Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /Library/Application Support/ClaudeCode/managed-settings.json
+2026-03-11T01:56:03.899Z [DEBUG] [STARTUP] Loading MCP configs...
+2026-03-11T01:56:03.901Z [DEBUG] Git remote URL: null
+2026-03-11T01:56:03.901Z [DEBUG] No git remote URL found
+2026-03-11T01:56:03.902Z [DEBUG] [ToolSearch:optimistic] mode=tst, ENABLE_TOOL_SEARCH=undefined, result=true
+2026-03-11T01:56:03.902Z [DEBUG] [STARTUP] Running setup()...
+2026-03-11T01:56:03.906Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-11T01:56:03.906Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /Library/Application Support/ClaudeCode/managed-settings.json
+2026-03-11T01:56:03.907Z [DEBUG] Loading skills from: managed=/Library/Application Support/ClaudeCode/.claude/skills, user=/Users/gaolei/.claude/skills, project=[]
+2026-03-11T01:56:03.908Z [DEBUG] Error log sink initialized
+2026-03-11T01:56:03.911Z [DEBUG] [Claude in Chrome] Found chrome profiles: Default
+2026-03-11T01:56:03.911Z [DEBUG] installed_plugins.json doesn't exist, returning empty V2 object
+2026-03-11T01:56:03.911Z [DEBUG] Found 0 plugins (0 enabled, 0 disabled)
+2026-03-11T01:56:03.911Z [DEBUG] getPluginSkills: Processing 0 enabled plugins
+2026-03-11T01:56:03.911Z [DEBUG] Registered 0 hooks from 0 plugins
+2026-03-11T01:56:03.911Z [DEBUG] Total plugin skills loaded: 0
+2026-03-11T01:56:03.911Z [DEBUG] Total plugin commands loaded: 0
+2026-03-11T01:56:03.912Z [DEBUG] Loaded 0 unique skills (0 unconditional, 0 conditional, managed: 0, user: 0, project: 0, additional: 0, legacy commands: 0)
+2026-03-11T01:56:03.912Z [DEBUG] getSkills returning: 0 skill dir commands, 0 plugin skills, 5 bundled skills, 0 builtin plugin skills
+2026-03-11T01:56:03.921Z [DEBUG] [STARTUP] setup() completed in 19ms
+2026-03-11T01:56:03.921Z [DEBUG] [STARTUP] Loading commands and agents...
+2026-03-11T01:56:03.921Z [DEBUG] Total plugin agents loaded: 0
+2026-03-11T01:56:03.921Z [DEBUG] [STARTUP] Commands and agents loaded in 0ms
+2026-03-11T01:56:03.929Z [DEBUG] [STARTUP] Running showSetupScreens()...
+2026-03-11T01:56:04.574Z [DEBUG] [keybindings] KeybindingSetup initialized with 104 bindings, 0 warnings
+2026-03-11T01:56:04.600Z [DEBUG] [keybindings] Skipping file watcher - user customization disabled
+2026-03-11T01:56:04.602Z [DEBUG] [Claude in Chrome] Found brave profiles: Default
+2026-03-11T01:56:04.611Z [ERROR] Error: Error: NON-FATAL: Lock acquisition failed for /Users/gaolei/.local/share/claude/versions/2.1.69 (expected in multi-process scenarios)
+    at ZCA (/$bunfs/root/src/entrypoints/cli.js:2397:2066)
+    at PUL (/$bunfs/root/src/entrypoints/cli.js:2397:1819)
+    at processTicksAndRejections (native:7:39)
+2026-03-11T01:56:04.616Z [DEBUG] [Claude in Chrome] Found edge profiles: Profile 1
+2026-03-11T01:56:04.628Z [DEBUG] [Claude in Chrome] Extension not found in any browser
+2026-03-11T01:56:04.910Z [DEBUG] Writing to temp file: /Users/gaolei/.claude.json.tmp.38690.1773194164910
+2026-03-11T01:56:04.910Z [DEBUG] Preserving file permissions: 100600
+2026-03-11T01:56:04.911Z [DEBUG] Temp file written successfully, size: 383 bytes
+2026-03-11T01:56:04.911Z [DEBUG] Applied original permissions to temp file
+2026-03-11T01:56:04.911Z [DEBUG] Renaming /Users/gaolei/.claude.json.tmp.38690.1773194164910 to /Users/gaolei/.claude.json
+2026-03-11T01:56:04.912Z [DEBUG] File /Users/gaolei/.claude.json written atomically
+2026-03-11T01:56:07.431Z [DEBUG] Writing to temp file: /Users/gaolei/.claude.json.tmp.38690.1773194167431
+2026-03-11T01:56:07.431Z [DEBUG] Preserving file permissions: 100600
+2026-03-11T01:56:07.431Z [DEBUG] Temp file written successfully, size: 383 bytes
+2026-03-11T01:56:07.431Z [DEBUG] Applied original permissions to temp file
+2026-03-11T01:56:07.431Z [DEBUG] Renaming /Users/gaolei/.claude.json.tmp.38690.1773194167431 to /Users/gaolei/.claude.json
+2026-03-11T01:56:07.431Z [DEBUG] File /Users/gaolei/.claude.json written atomically
+2026-03-11T01:56:07.432Z [DEBUG] Writing to temp file: /Users/gaolei/.claude.json.tmp.38690.1773194167432
+2026-03-11T01:56:07.432Z [DEBUG] Preserving file permissions: 100600
+2026-03-11T01:56:07.433Z [DEBUG] Temp file written successfully, size: 383 bytes
+2026-03-11T01:56:07.433Z [DEBUG] Applied original permissions to temp file
+2026-03-11T01:56:07.433Z [DEBUG] Renaming /Users/gaolei/.claude.json.tmp.38690.1773194167432 to /Users/gaolei/.claude.json
+2026-03-11T01:56:07.433Z [DEBUG] File /Users/gaolei/.claude.json written atomically
+2026-03-11T01:56:07.441Z [DEBUG] Full reset (shrink->below): prevHeight=38, nextHeight=28, viewport=30
+2026-03-11T01:56:25.971Z [DEBUG] Full reset (shrink->below): prevHeight=33, nextHeight=28, viewport=30

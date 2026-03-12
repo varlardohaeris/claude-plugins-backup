@@ -1,0 +1,304 @@
+2026-03-11T09:41:06.361Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-11T09:41:06.362Z [DEBUG] MDM settings load completed in 34ms
+2026-03-11T09:41:06.421Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-11T09:41:06.421Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /Users/gaolei/workspace/.claude/settings.json
+2026-03-11T09:41:06.421Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-11T09:41:06.421Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /Users/gaolei/workspace/.claude/settings.local.json
+2026-03-11T09:41:06.447Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-11T09:41:06.447Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-11T09:41:06.447Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /Library/Application Support/ClaudeCode/managed-settings.json
+2026-03-11T09:41:06.447Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-11T09:41:06.447Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-11T09:41:06.447Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /Library/Application Support/ClaudeCode/managed-settings.json
+2026-03-11T09:41:06.448Z [DEBUG] [init] configureGlobalMTLS starting
+2026-03-11T09:41:06.448Z [DEBUG] [init] configureGlobalMTLS complete
+2026-03-11T09:41:06.448Z [DEBUG] [init] configureGlobalAgents starting
+2026-03-11T09:41:06.448Z [DEBUG] [init] configureGlobalAgents complete
+2026-03-11T09:41:06.450Z [DEBUG] Error log sink initialized
+2026-03-11T09:41:06.455Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-11T09:41:06.466Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-11T09:41:06.466Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-11T09:41:06.466Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /Library/Application Support/ClaudeCode/managed-settings.json
+2026-03-11T09:41:06.467Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-11T09:41:06.467Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /Users/gaolei/workspace/.claude/settings.json
+2026-03-11T09:41:06.467Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-11T09:41:06.467Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /Users/gaolei/workspace/.claude/settings.local.json
+2026-03-11T09:41:06.467Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-11T09:41:06.467Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-11T09:41:06.467Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /Library/Application Support/ClaudeCode/managed-settings.json
+2026-03-11T09:41:06.478Z [DEBUG] [STARTUP] Loading MCP configs...
+2026-03-11T09:41:06.480Z [DEBUG] Git remote URL: null
+2026-03-11T09:41:06.480Z [DEBUG] No git remote URL found
+2026-03-11T09:41:06.480Z [DEBUG] [ToolSearch:optimistic] mode=tst, ENABLE_TOOL_SEARCH=undefined, result=true
+2026-03-11T09:41:06.481Z [DEBUG] [STARTUP] Running setup()...
+2026-03-11T09:41:06.491Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-11T09:41:06.492Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-11T09:41:06.492Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /Library/Application Support/ClaudeCode/managed-settings.json
+2026-03-11T09:41:06.492Z [DEBUG] Loading skills from: managed=/Library/Application Support/ClaudeCode/.claude/skills, user=/Users/gaolei/.claude/skills, project=[]
+2026-03-11T09:41:06.493Z [DEBUG] Error log sink initialized
+2026-03-11T09:41:06.500Z [DEBUG] [Claude in Chrome] Found chrome profiles: Default
+2026-03-11T09:41:06.502Z [DEBUG] installed_plugins.json doesn't exist, returning empty V2 object
+2026-03-11T09:41:06.502Z [DEBUG] Found 0 plugins (0 enabled, 0 disabled)
+2026-03-11T09:41:06.502Z [DEBUG] getPluginSkills: Processing 0 enabled plugins
+2026-03-11T09:41:06.502Z [DEBUG] Registered 0 hooks from 0 plugins
+2026-03-11T09:41:06.502Z [DEBUG] Total plugin skills loaded: 0
+2026-03-11T09:41:06.502Z [DEBUG] Total plugin commands loaded: 0
+2026-03-11T09:41:06.504Z [DEBUG] Loaded 0 unique skills (0 unconditional, 0 conditional, managed: 0, user: 0, project: 0, additional: 0, legacy commands: 0)
+2026-03-11T09:41:06.504Z [DEBUG] getSkills returning: 0 skill dir commands, 0 plugin skills, 5 bundled skills, 0 builtin plugin skills
+2026-03-11T09:41:06.506Z [DEBUG] [STARTUP] setup() completed in 25ms
+2026-03-11T09:41:06.506Z [DEBUG] [STARTUP] Loading commands and agents...
+2026-03-11T09:41:06.506Z [DEBUG] Total plugin agents loaded: 0
+2026-03-11T09:41:06.507Z [DEBUG] [STARTUP] Commands and agents loaded in 1ms
+2026-03-11T09:41:06.518Z [DEBUG] [STARTUP] Running showSetupScreens()...
+2026-03-11T09:41:06.522Z [DEBUG] [keybindings] KeybindingSetup initialized with 104 bindings, 0 warnings
+2026-03-11T09:41:06.523Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-11T09:41:06.523Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /Users/gaolei/workspace/.claude/settings.json
+2026-03-11T09:41:06.523Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-11T09:41:06.524Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /Users/gaolei/workspace/.claude/settings.local.json
+2026-03-11T09:41:06.524Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-11T09:41:06.524Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /Users/gaolei/workspace/.claude/settings.json
+2026-03-11T09:41:06.524Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-11T09:41:06.524Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /Users/gaolei/workspace/.claude/settings.local.json
+2026-03-11T09:41:06.524Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-11T09:41:06.524Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /Users/gaolei/workspace/.claude/settings.json
+2026-03-11T09:41:06.524Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-11T09:41:06.524Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /Users/gaolei/workspace/.claude/settings.local.json
+2026-03-11T09:41:06.524Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-11T09:41:06.524Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /Users/gaolei/workspace/.claude/settings.json
+2026-03-11T09:41:06.524Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-11T09:41:06.524Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /Users/gaolei/workspace/.claude/settings.local.json
+2026-03-11T09:41:06.524Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-11T09:41:06.524Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /Users/gaolei/workspace/.claude/settings.json
+2026-03-11T09:41:06.524Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-11T09:41:06.524Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /Users/gaolei/workspace/.claude/settings.local.json
+2026-03-11T09:41:06.524Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-11T09:41:06.524Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /Users/gaolei/workspace/.claude/settings.json
+2026-03-11T09:41:06.524Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-11T09:41:06.524Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /Users/gaolei/workspace/.claude/settings.local.json
+2026-03-11T09:41:06.548Z [DEBUG] [Claude in Chrome] Found brave profiles: Default
+2026-03-11T09:41:06.548Z [DEBUG] [keybindings] Watching for changes to /Users/gaolei/.claude/keybindings.json
+2026-03-11T09:41:06.550Z [ERROR] Error: Error: NON-FATAL: Lock acquisition failed for /Users/gaolei/.local/share/claude/versions/2.1.69 (expected in multi-process scenarios)
+    at ZCA (/$bunfs/root/src/entrypoints/cli.js:2397:2066)
+    at PUL (/$bunfs/root/src/entrypoints/cli.js:2397:1819)
+    at processTicksAndRejections (native:7:39)
+2026-03-11T09:41:06.561Z [DEBUG] [Claude in Chrome] Found edge profiles: Profile 1
+2026-03-11T09:41:06.562Z [DEBUG] [Claude in Chrome] Extension not found in any browser
+2026-03-11T09:41:07.261Z [DEBUG] Remote settings: No settings found (404)
+2026-03-11T09:41:07.262Z [DEBUG] Programmatic settings change notification for policySettings
+2026-03-11T09:41:07.262Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-11T09:41:07.262Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /Users/gaolei/workspace/.claude/settings.json
+2026-03-11T09:41:07.262Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-11T09:41:07.262Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /Users/gaolei/workspace/.claude/settings.local.json
+2026-03-11T09:41:07.262Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-11T09:41:07.262Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /Library/Application Support/ClaudeCode/managed-settings.json
+2026-03-11T09:41:07.262Z [DEBUG] Plugin hooks: skipping reload, enabledPlugins unchanged
+2026-03-11T09:41:07.263Z [DEBUG] Settings changed from policySettings, updating app state
+2026-03-11T09:41:07.263Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-11T09:41:07.263Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /Library/Application Support/ClaudeCode/managed-settings.json
+2026-03-11T09:41:07.264Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-11T09:41:07.264Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /Users/gaolei/workspace/.claude/settings.json
+2026-03-11T09:41:07.264Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-11T09:41:07.264Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /Users/gaolei/workspace/.claude/settings.local.json
+2026-03-11T09:41:07.264Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-11T09:41:07.264Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /Library/Application Support/ClaudeCode/managed-settings.json
+2026-03-11T09:41:07.264Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-11T09:41:07.264Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /Users/gaolei/workspace/.claude/settings.json
+2026-03-11T09:41:07.264Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-11T09:41:07.264Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /Users/gaolei/workspace/.claude/settings.local.json
+2026-03-11T09:41:07.265Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-11T09:41:07.265Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /Library/Application Support/ClaudeCode/managed-settings.json
+2026-03-11T09:41:07.265Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-11T09:41:07.265Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /Library/Application Support/ClaudeCode/managed-settings.json
+2026-03-11T09:41:07.265Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-11T09:41:07.265Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /Library/Application Support/ClaudeCode/managed-settings.json
+2026-03-11T09:41:07.265Z [DEBUG] Replacing all allow rules for destination 'userSettings' with 0 rule(s): []
+2026-03-11T09:41:07.265Z [DEBUG] Replacing all deny rules for destination 'userSettings' with 0 rule(s): []
+2026-03-11T09:41:07.265Z [DEBUG] Replacing all ask rules for destination 'userSettings' with 0 rule(s): []
+2026-03-11T09:41:07.265Z [DEBUG] Replacing all allow rules for destination 'projectSettings' with 0 rule(s): []
+2026-03-11T09:41:07.265Z [DEBUG] Replacing all deny rules for destination 'projectSettings' with 0 rule(s): []
+2026-03-11T09:41:07.265Z [DEBUG] Replacing all ask rules for destination 'projectSettings' with 0 rule(s): []
+2026-03-11T09:41:07.265Z [DEBUG] Replacing all allow rules for destination 'localSettings' with 0 rule(s): []
+2026-03-11T09:41:07.265Z [DEBUG] Replacing all deny rules for destination 'localSettings' with 0 rule(s): []
+2026-03-11T09:41:07.265Z [DEBUG] Replacing all ask rules for destination 'localSettings' with 0 rule(s): []
+2026-03-11T09:41:07.401Z [DEBUG] Policy limits: Fetched successfully
+2026-03-11T09:41:07.402Z [DEBUG] Policy limits: Saved to /Users/gaolei/.claude/policy-limits.json
+2026-03-11T09:41:07.402Z [DEBUG] Policy limits: Applied new restrictions successfully
+2026-03-11T09:41:08.087Z [DEBUG] Writing to temp file: /Users/gaolei/.claude.json.tmp.55570.1773222068087
+2026-03-11T09:41:08.087Z [DEBUG] Preserving file permissions: 100600
+2026-03-11T09:41:08.087Z [DEBUG] Temp file written successfully, size: 3276 bytes
+2026-03-11T09:41:08.087Z [DEBUG] Applied original permissions to temp file
+2026-03-11T09:41:08.087Z [DEBUG] Renaming /Users/gaolei/.claude.json.tmp.55570.1773222068087 to /Users/gaolei/.claude.json
+2026-03-11T09:41:08.088Z [DEBUG] File /Users/gaolei/.claude.json written atomically
+2026-03-11T09:41:08.090Z [DEBUG] [3P telemetry] Waiting for remote managed settings before telemetry init
+2026-03-11T09:41:08.090Z [DEBUG] Not in a GitHub repository, skipping path mapping update
+2026-03-11T09:41:08.090Z [DEBUG] [3P telemetry] Remote managed settings loaded, initializing telemetry
+2026-03-11T09:41:08.090Z [DEBUG] [STARTUP] showSetupScreens() completed in 1572ms
+2026-03-11T09:41:08.091Z [DEBUG] [LSP MANAGER] initializeLspServerManager() called
+2026-03-11T09:41:08.091Z [DEBUG] [LSP MANAGER] Created manager instance, state=pending
+2026-03-11T09:41:08.091Z [DEBUG] [LSP MANAGER] Starting async initialization (generation 1)
+2026-03-11T09:41:08.092Z [DEBUG] Starting background startup prefetches
+2026-03-11T09:41:08.128Z [DEBUG] [STARTUP] MCP configs resolved in 24ms (awaited at +1650ms)
+2026-03-11T09:41:08.128Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-11T09:41:08.128Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /Library/Application Support/ClaudeCode/managed-settings.json
+2026-03-11T09:41:08.132Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-11T09:41:08.132Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /Library/Application Support/ClaudeCode/managed-settings.json
+2026-03-11T09:41:08.133Z [DEBUG] [Perfetto] initializePerfettoTracing called, env value: undefined
+2026-03-11T09:41:08.133Z [DEBUG] [3P telemetry] isTelemetryEnabled=false (CLAUDE_CODE_ENABLE_TELEMETRY=undefined)
+2026-03-11T09:41:08.135Z [DEBUG] Total LSP servers loaded: 0
+2026-03-11T09:41:08.137Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-11T09:41:08.137Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /Library/Application Support/ClaudeCode/managed-settings.json
+2026-03-11T09:41:08.137Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-11T09:41:08.137Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /Library/Application Support/ClaudeCode/managed-settings.json
+2026-03-11T09:41:08.137Z [DEBUG] Getting matching hook commands for SessionStart with query: startup
+2026-03-11T09:41:08.137Z [DEBUG] Found 0 hook matchers in settings
+2026-03-11T09:41:08.137Z [DEBUG] Matched 0 unique hooks for query "startup" (0 before deduplication)
+2026-03-11T09:41:08.137Z [DEBUG] Initialized versioned plugins system with 0 plugins
+2026-03-11T09:41:08.138Z [DEBUG] [LSP SERVER MANAGER] getAllLspServers returned 0 server(s)
+2026-03-11T09:41:08.138Z [DEBUG] LSP manager initialized with 0 servers
+2026-03-11T09:41:08.141Z [DEBUG] [Reconnection] computeInitialTeamContext: No teammate context set (not a teammate)
+2026-03-11T09:41:08.166Z [DEBUG] Writing to temp file: /Users/gaolei/.claude.json.tmp.55570.1773222068166
+2026-03-11T09:41:08.166Z [DEBUG] Preserving file permissions: 100600
+2026-03-11T09:41:08.177Z [DEBUG] Temp file written successfully, size: 3276 bytes
+2026-03-11T09:41:08.177Z [DEBUG] Applied original permissions to temp file
+2026-03-11T09:41:08.177Z [DEBUG] Renaming /Users/gaolei/.claude.json.tmp.55570.1773222068166 to /Users/gaolei/.claude.json
+2026-03-11T09:41:08.177Z [DEBUG] File /Users/gaolei/.claude.json written atomically
+2026-03-11T09:41:08.179Z [DEBUG] LSP server manager initialized successfully
+2026-03-11T09:41:08.179Z [DEBUG] LSP notification handlers registered successfully for all 0 server(s)
+2026-03-11T09:41:08.233Z [DEBUG] [keybindings] KeybindingSetup initialized with 104 bindings, 0 warnings
+2026-03-11T09:41:08.307Z [DEBUG] [REPL:mount] REPL mounted, disabled=false
+2026-03-11T09:41:08.310Z [DEBUG] Official marketplace auto-install skipped: already_attempted
+2026-03-11T09:41:08.311Z [DEBUG] performStartupChecks called
+2026-03-11T09:41:08.311Z [DEBUG] Starting background plugin installations
+2026-03-11T09:41:08.314Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-03-11T09:41:08.314Z [DEBUG] [API:auth] OAuth token check starting
+2026-03-11T09:41:08.314Z [DEBUG] No CLAUDE.md/rules files found
+2026-03-11T09:41:08.316Z [DEBUG] performBackgroundPluginInstallations called
+2026-03-11T09:41:08.991Z [DEBUG] [API:auth] OAuth token check complete
+2026-03-11T09:41:08.993Z [DEBUG] [claudeai-mcp] Checking gate (cached)...
+2026-03-11T09:41:08.993Z [DEBUG] [claudeai-mcp] Gate returned: true
+2026-03-11T09:41:08.993Z [DEBUG] [claudeai-mcp] No access token
+2026-03-11T09:41:08.994Z [DEBUG] AutoUpdaterWrapper: Installation type: native
+2026-03-11T09:41:09.003Z [DEBUG] Security messages are fresh (<1h old), skipping fetch
+2026-03-11T09:41:09.034Z [DEBUG] Org fast mode: disabled (preference)
+2026-03-11T09:41:09.035Z [DEBUG] Watching for changes in setting files /Users/gaolei/.claude/settings.json...
+2026-03-11T09:41:09.066Z [DEBUG] Fast mode unavailable: Fast mode has been disabled by your organization
+2026-03-11T09:41:09.087Z [DEBUG] Loaded plugins - Enabled: 0, Disabled: 0, Commands: 0, Agents: 0, Errors: 0
+2026-03-11T09:41:09.090Z [DEBUG] Fast mode unavailable: Fast mode has been disabled by your organization
+2026-03-11T09:41:09.141Z [DEBUG] rg error (signal=undefined, code=ABORT_ERR, stderr: ), 0 results
+2026-03-11T09:41:09.141Z [ERROR] AbortError: AbortError: The operation was aborted.
+    at unknown
+    at abortChildProcess (node:child_process:935:42)
+    at onAbortListener2 (node:child_process:35:24)
+2026-03-11T09:41:09.141Z [ERROR] RipgrepTimeoutError: RipgrepTimeoutError: Ripgrep search timed out after 20 seconds. The search may have matched files but did not complete in time. Try searching a more specific path or pattern.
+    at M (/$bunfs/root/src/entrypoints/cli.js:116:190)
+    at <anonymous> (/$bunfs/root/src/entrypoints/cli.js:116:404)
+    at exitHandler (node:child_process:109:27)
+    at errorHandler (node:child_process:118:16)
+    at emitError (node:events:43:23)
+    at abortChildProcess (node:child_process:935:17)
+    at onAbortListener2 (node:child_process:35:24)
+2026-03-11T09:41:09.290Z [ERROR] API error (attempt 1/3): 400 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011CYw5BiS9nh1XQ8sQizzFc"}
+2026-03-11T09:41:09.290Z [ERROR] Error: Error: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011CYw5BiS9nh1XQ8sQizzFc"}
+    at generate (/$bunfs/root/src/entrypoints/cli.js:292:8975)
+    at makeRequest (/$bunfs/root/src/entrypoints/cli.js:331:5435)
+    at processTicksAndRejections (native:7:39)
+2026-03-11T09:41:09.292Z [DEBUG] Fast mode unavailable: Fast mode has been disabled by your organization
+2026-03-11T09:41:09.315Z [DEBUG] Fast mode unavailable: Fast mode has been disabled by your organization
+2026-03-11T09:41:09.418Z [DEBUG] Fast mode unavailable: Fast mode has been disabled by your organization
+2026-03-11T09:41:09.423Z [DEBUG] Fast mode unavailable: Fast mode has been disabled by your organization
+2026-03-11T09:41:09.434Z [DEBUG] Ripgrep first use test: PASSED (mode=builtin, path=/Users/gaolei/.local/share/claude/versions/2.1.69)
+2026-03-11T09:41:09.973Z [DEBUG] Checking for native installer update to version 2.1.72
+2026-03-11T09:41:09.973Z [DEBUG] Downloading native installer version 2.1.72
+2026-03-11T09:41:10.178Z [DEBUG] rg error (signal=null, code=2, stderr: rg: /Users/gaolei/.claude/plugins/cache: IO error for operation on /Users/gaolei/.claude/plugins/cache: No such file or directory (os error 2)
+), 0 results
+2026-03-11T09:41:10.251Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-11T09:41:10.251Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /Library/Application Support/ClaudeCode/managed-settings.json
+2026-03-11T09:41:10.251Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-11T09:41:10.251Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /Library/Application Support/ClaudeCode/managed-settings.json
+2026-03-11T09:41:13.230Z [DEBUG] SSH config check: code=1 configured=true
+2026-03-11T09:41:13.237Z [DEBUG] git pull: cwd=/Users/gaolei/.claude/plugins/marketplaces/anthropics-claude-code ref=default
+2026-03-11T09:41:13.239Z [WARN] git pull failed, will re-clone:
+2026-03-11T09:41:13.241Z [DEBUG] git clone: url=git@github.com:anthropics/claude-code.git ref=default timeout=120000ms
+2026-03-11T09:41:13.262Z [DEBUG] SSH config check: code=1 configured=false
+2026-03-11T09:41:13.326Z [DEBUG] git pull: cwd=/Users/gaolei/.claude/plugins/marketplaces/claude-plugins-official ref=default
+2026-03-11T09:41:17.232Z [DEBUG] Successfully refreshed marketplace: claude-plugins-official
+2026-03-11T09:41:17.232Z [DEBUG] Plugin autoupdate: checking installed plugins
+2026-03-11T09:43:13.242Z [WARN] git clone failed: url=git@github.com:anthropics/claude-code.git code=1 error=Command timed out after 120000 milliseconds: /usr/bin/git -c core.sshCommand=ssh -o BatchMode=yes -o StrictHostKeyChecking=yes clone --depth 1 --recurse-submodules --shallow-submodules git@github.com:anthropics/claude-code.git /Users/gaolei/.claude/plugins/marketplaces/anthropics-claude-code
+Timed out stderr=Cloning into '/Users/gaolei/.claude/plugins/marketplaces/anthropics-claude-code'...
+2026-03-11T09:43:13.249Z [ERROR] Error: Error: Failed to clone marketplace repository: Git clone timed out after 120s. The repository may be too large for the current timeout. Set CLAUDE_CODE_PLUGIN_GIT_TIMEOUT_MS to increase it (e.g., 300000 for 5 minutes).
+
+Original error: Cloning into '/Users/gaolei/.claude/plugins/marketplaces/anthropics-claude-code'...
+    at zl (/$bunfs/root/src/entrypoints/cli.js:2030:208)
+    at async ykL (unknown)
+    at async QU (unknown)
+    at unknown
+    at processTicksAndRejections (native:7:39)
+2026-03-11T09:43:13.249Z [INFO] SSH clone failed for anthropics/claude-code despite SSH being configured, falling back to HTTPS
+2026-03-11T09:43:13.256Z [DEBUG] git pull: cwd=/Users/gaolei/.claude/plugins/marketplaces/anthropics-claude-code ref=default
+2026-03-11T09:43:13.258Z [WARN] git pull failed, will re-clone:
+2026-03-11T09:43:13.258Z [DEBUG] git clone: url=https://github.com/anthropics/claude-code.git ref=default timeout=120000ms
+2026-03-11T09:44:00.107Z [DEBUG] git clone succeeded: https://github.com/anthropics/claude-code.git
+2026-03-11T09:44:00.107Z [DEBUG] Reading marketplace from /Users/gaolei/.claude/plugins/marketplaces/anthropics-claude-code/.claude-plugin/marketplace.json
+2026-03-11T09:44:00.115Z [DEBUG] Added marketplace source: claude-code-plugins
+2026-03-11T09:44:00.116Z [DEBUG] Writing to temp file: /Users/gaolei/.claude/settings.json.tmp.55570.1773222240116
+2026-03-11T09:44:00.116Z [DEBUG] Preserving file permissions: 100644
+2026-03-11T09:44:00.117Z [DEBUG] Temp file written successfully, size: 168 bytes
+2026-03-11T09:44:00.117Z [DEBUG] Applied original permissions to temp file
+2026-03-11T09:44:00.117Z [DEBUG] Renaming /Users/gaolei/.claude/settings.json.tmp.55570.1773222240116 to /Users/gaolei/.claude/settings.json
+2026-03-11T09:44:00.117Z [DEBUG] File /Users/gaolei/.claude/settings.json written atomically
+2026-03-11T09:44:00.119Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-11T09:44:00.119Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /Users/gaolei/workspace/.claude/settings.json
+2026-03-11T09:44:00.119Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-11T09:44:00.119Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /Users/gaolei/workspace/.claude/settings.local.json
+2026-03-11T09:44:00.119Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-11T09:44:00.119Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /Library/Application Support/ClaudeCode/managed-settings.json
+2026-03-11T09:44:00.128Z [DEBUG] FileHistory: Added snapshot for 8a3f977e-af2e-4edd-8b3d-ff5ef980dcb5, tracking 0 files
+2026-03-11T09:44:00.134Z [DEBUG] [useDeferredValue] Messages deferred by 3 (0→3)
+2026-03-11T09:44:00.168Z [DEBUG] Fast mode unavailable: Fast mode has been disabled by your organization
+2026-03-11T09:44:00.182Z [DEBUG] Started caffeinate to prevent sleep
+2026-03-11T09:44:00.185Z [DEBUG] AutoUpdaterWrapper: Installation type: native
+2026-03-11T09:44:00.194Z [DEBUG] Writing to temp file: /Users/gaolei/.claude.json.tmp.55570.1773222240194
+2026-03-11T09:44:00.194Z [DEBUG] Preserving file permissions: 100600
+2026-03-11T09:44:00.194Z [DEBUG] Temp file written successfully, size: 3314 bytes
+2026-03-11T09:44:00.194Z [DEBUG] Applied original permissions to temp file
+2026-03-11T09:44:00.194Z [DEBUG] Renaming /Users/gaolei/.claude.json.tmp.55570.1773222240194 to /Users/gaolei/.claude.json
+2026-03-11T09:44:00.194Z [DEBUG] File /Users/gaolei/.claude.json written atomically
+2026-03-11T09:44:00.197Z [DEBUG] Writing to temp file: /Users/gaolei/.claude.json.tmp.55570.1773222240197
+2026-03-11T09:44:00.197Z [DEBUG] Preserving file permissions: 100600
+2026-03-11T09:44:00.197Z [DEBUG] Temp file written successfully, size: 3363 bytes
+2026-03-11T09:44:00.197Z [DEBUG] Applied original permissions to temp file
+2026-03-11T09:44:00.197Z [DEBUG] Renaming /Users/gaolei/.claude.json.tmp.55570.1773222240197 to /Users/gaolei/.claude.json
+2026-03-11T09:44:00.197Z [DEBUG] File /Users/gaolei/.claude.json written atomically
+2026-03-11T09:44:00.199Z [DEBUG] Writing to temp file: /Users/gaolei/.claude.json.tmp.55570.1773222240199
+2026-03-11T09:44:00.199Z [DEBUG] Preserving file permissions: 100600
+2026-03-11T09:44:00.199Z [DEBUG] Temp file written successfully, size: 3401 bytes
+2026-03-11T09:44:00.199Z [DEBUG] Applied original permissions to temp file
+2026-03-11T09:44:00.199Z [DEBUG] Renaming /Users/gaolei/.claude.json.tmp.55570.1773222240199 to /Users/gaolei/.claude.json
+2026-03-11T09:44:00.199Z [DEBUG] File /Users/gaolei/.claude.json written atomically
+2026-03-11T09:44:00.200Z [DEBUG] [useDeferredValue] Messages deferred by 3 (0→3)
+2026-03-11T09:44:00.201Z [DEBUG] Fast mode unavailable: Fast mode has been disabled by your organization
+2026-03-11T09:44:00.204Z [DEBUG] Stopped caffeinate, allowing sleep
+2026-03-11T09:44:00.208Z [DEBUG] Fast mode unavailable: Fast mode has been disabled by your organization
+2026-03-11T09:44:00.216Z [DEBUG] Fast mode unavailable: Fast mode has been disabled by your organization
+2026-03-11T09:44:01.047Z [DEBUG] Checking for native installer update to version 2.1.72
+2026-03-11T09:44:01.048Z [DEBUG] Downloading native installer version 2.1.72
+2026-03-11T09:45:00.208Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-11T09:45:00.208Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /Library/Application Support/ClaudeCode/managed-settings.json
+2026-03-11T09:45:00.208Z [DEBUG] detectFileEncoding failed for expected reason: ENOENT
+2026-03-11T09:45:00.208Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /Library/Application Support/ClaudeCode/managed-settings.json
+2026-03-11T09:45:00.208Z [DEBUG] Getting matching hook commands for Notification with query: idle_prompt
+2026-03-11T09:45:00.208Z [DEBUG] Found 0 hook matchers in settings
+2026-03-11T09:45:00.208Z [DEBUG] Matched 0 unique hooks for query "idle_prompt" (0 before deduplication)
+2026-03-11T09:45:03.929Z [DEBUG] Atomically installed binary to /Users/gaolei/.local/share/claude/versions/2.1.72
+2026-03-11T09:45:03.964Z [DEBUG] Created directory /Users/gaolei/.local/bin for symlink
+2026-03-11T09:45:03.965Z [DEBUG] Atomically updated symlink /Users/gaolei/.local/bin/claude -> /Users/gaolei/.local/share/claude/versions/2.1.72
+2026-03-11T09:45:03.965Z [DEBUG] Successfully updated to version 2.1.72
+2026-03-11T09:45:03.968Z [DEBUG] Fast mode unavailable: Fast mode has been disabled by your organization
+2026-03-11T09:45:03.978Z [DEBUG] Writing to temp file: /Users/gaolei/.claude.json.tmp.55570.1773222303978
+2026-03-11T09:45:03.978Z [DEBUG] Preserving file permissions: 100600
+2026-03-11T09:45:03.978Z [DEBUG] Temp file written successfully, size: 3446 bytes
+2026-03-11T09:45:03.978Z [DEBUG] Applied original permissions to temp file
+2026-03-11T09:45:03.978Z [DEBUG] Renaming /Users/gaolei/.claude.json.tmp.55570.1773222303978 to /Users/gaolei/.claude.json
+2026-03-11T09:45:03.979Z [DEBUG] File /Users/gaolei/.claude.json written atomically
+2026-03-11T09:45:30.107Z [DEBUG] Fast mode unavailable: Fast mode has been disabled by your organization
+2026-03-11T09:45:33.289Z [DEBUG] Fast mode unavailable: Fast mode has been disabled by your organization

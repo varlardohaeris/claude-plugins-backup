@@ -1,0 +1,85 @@
+{
+  "version": 2,
+  "plugins": {
+    "clangd-lsp@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/Users/gaolei/.claude/plugins/cache/claude-plugins-official/clangd-lsp/1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-03-12T00:15:29.493Z",
+        "lastUpdated": "2026-03-12T00:15:29.493Z",
+        "gitCommitSha": "bd041495bd2a1f3e21317f37277b2f5aa152b759"
+      }
+    ],
+    "pyright-lsp@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/Users/gaolei/.claude/plugins/cache/claude-plugins-official/pyright-lsp/1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-03-12T00:15:09.050Z",
+        "lastUpdated": "2026-03-12T00:15:09.050Z",
+        "gitCommitSha": "bd041495bd2a1f3e21317f37277b2f5aa152b759"
+      }
+    ],
+    "gopls-lsp@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/Users/gaolei/.claude/plugins/cache/claude-plugins-official/gopls-lsp/1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-03-12T00:15:13.362Z",
+        "lastUpdated": "2026-03-12T00:15:13.362Z",
+        "gitCommitSha": "bd041495bd2a1f3e21317f37277b2f5aa152b759"
+      }
+    ],
+    "rust-analyzer-lsp@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/Users/gaolei/.claude/plugins/cache/claude-plugins-official/rust-analyzer-lsp/1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-03-12T00:15:20.837Z",
+        "lastUpdated": "2026-03-12T00:15:20.837Z",
+        "gitCommitSha": "bd041495bd2a1f3e21317f37277b2f5aa152b759"
+      }
+    ],
+    "jdtls-lsp@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/Users/gaolei/.claude/plugins/cache/claude-plugins-official/jdtls-lsp/1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-03-12T00:15:24.493Z",
+        "lastUpdated": "2026-03-12T00:15:24.493Z",
+        "gitCommitSha": "bd041495bd2a1f3e21317f37277b2f5aa152b759"
+      }
+    ],
+    "csharp-lsp@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/Users/gaolei/.claude/plugins/cache/claude-plugins-official/csharp-lsp/1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-03-12T00:15:33.812Z",
+        "lastUpdated": "2026-03-12T00:15:33.812Z",
+        "gitCommitSha": "bd041495bd2a1f3e21317f37277b2f5aa152b759"
+      }
+    ],
+    "kotlin-lsp@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/Users/gaolei/.claude/plugins/cache/claude-plugins-official/kotlin-lsp/1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-03-12T00:15:39.283Z",
+        "lastUpdated": "2026-03-12T00:15:39.283Z",
+        "gitCommitSha": "bd041495bd2a1f3e21317f37277b2f5aa152b759"
+      }
+    ],
+    "lua-lsp@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "/Users/gaolei/.claude/plugins/cache/claude-plugins-official/lua-lsp/1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-03-12T00:15:43.244Z",
+        "lastUpdated": "2026-03-12T00:15:43.244Z",
+        "gitCommitSha": "bd041495bd2a1f3e21317f37277b2f5aa152b759"
+      }
+    ]
+  }
+}
